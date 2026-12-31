@@ -1,0 +1,5 @@
+flask
+requests
+fastmcp==4.2.12
+openai
+python-dotenv
